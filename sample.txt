@@ -1,0 +1,5 @@
+Hello from Note Read Aloud.
+
+This is a short sample used to test the read-aloud pipeline.
+
+Have a nice day!
